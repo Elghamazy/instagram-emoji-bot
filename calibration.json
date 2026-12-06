@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "updated": "2026-12-06T15:28:42+0200",
+  "capture_region": {
+    "x": 830,
+    "y": 38,
+    "width": 384,
+    "height": 718
+  },
+  "touch": {
+    "offset_x": 140.0,
+    "offset_y": 0.0,
+    "scale_x": 0.534819,
+    "scale_y": 0.5350223546944859
+  },
+  "game": {
+    "paddle": {
+      "width": 112.19,
+      "height": 44.86,
+      "min_center_x": 58.0,
+      "max_center_x": 660.0,
+      "collision_y": 1223.31,
+      "center_y": 1265.37
+    },
+    "ball": {
+      "radius": 19.17
+    },
+    "playfield": {
+      "left": 13.0,
+      "right": 705.0,
+      "top": 157.0
+    }
+  }
+}
